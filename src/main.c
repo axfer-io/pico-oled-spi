@@ -45,7 +45,7 @@ static void sh1107_init_128x64(void) {
     oled_write_cmd(0xD5); oled_write_cmd(0x80);
 
     // Set Multiplex Ratio (128-1)
-    oled_write_cmd(0xA8); oled_write_cmd(0x7F);
+    oled_write_cmd(0xA8); oled_write_cmd(0x3F);
 
     // Set Display Offset
     oled_write_cmd(0xD3); oled_write_cmd(0x00);
