@@ -19,6 +19,7 @@ add_subdirectory(lib/utils)
 
 target_link_libraries(${FW_NAME}
     pico_stdlib
+    hardware_spi
     drivers
     utils
 )

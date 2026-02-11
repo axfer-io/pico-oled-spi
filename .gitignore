@@ -1,0 +1,10 @@
+build/
+**/build/
+.vscode/
+.idea/
+*.swp
+*.tmp
+*.log
+*.elf
+*.uf2
+*.bin
