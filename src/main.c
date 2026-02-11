@@ -14,7 +14,7 @@ static inline void cs_select(void)   { gpio_put(PIN_CS, 0); }
 static inline void cs_deselect(void) { gpio_put(PIN_CS, 1); }
 
 static void oled_write_cmd(uint8_t cmd) {
-    gpio_put(PIN_DC, 1); // command
+    gpio_put(PIN_DC, 0); // command
     cs_select();
     spi_write_blocking(OLED_SPI, &cmd, 1);
     cs_deselect();
